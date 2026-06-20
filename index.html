@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Domus Vet | Nutrição e bem-estar animal</title>
+    <meta
+      name="description"
+      content="Domus Vet: suplementos e petiscos naturais desidratados para cães e gatos saudáveis."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" data-scroll-progress></div>
+    <div class="scroll-glow" data-scroll-glow aria-hidden="true"></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#inicio" aria-label="Domus Vet">
+        <img src="assets/logo.png" alt="Logo Domus Vet" />
+        <span>Domus Vet</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" data-nav-toggle>
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#uso">Guia de uso</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="theme-toggle" type="button" aria-label="Ativar modo escuro" data-theme-toggle>
+        <i data-lucide="moon"></i>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero scroll-section" id="inicio" data-section-name="Inicio">
+        <div class="hero-media" aria-hidden="true">
+          <video autoplay muted loop playsinline poster="assets/logo.png">
+            <source src="assets/happy-dog.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-hero-copy>
+          <p class="eyebrow">Linha Pongo | Snacks naturais desidratados</p>
+          <h1>Domus Vet</h1>
+          <p class="hero-copy">
+            Nutrição e bem-estar animal com petiscos 100% naturais, produzidos por secagem
+            cuidadosa para preservar sabor, textura e qualidade.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalogo">
+              <i data-lucide="shopping-bag"></i>
+              Ver produtos
+            </a>
+            <a class="button secondary" href="#contato">
+              <i data-lucide="message-circle"></i>
+              Fazer pedido
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Resumo da marca">
+          <div>
+            <strong><span data-count="60">0</span>+</strong>
+            <span>opções naturais</span>
+          </div>
+          <div>
+            <strong>0%</strong>
+            <span>corantes artificiais</span>
+          </div>
+          <div>
+            <strong>15 dias</strong>
+            <span>após aberto</span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="trust-strip scroll-section" aria-label="Diferenciais">
+        <div data-reveal>
+          <i data-lucide="shield-check"></i>
+          <span>Sem conservantes artificiais</span>
+        </div>
+        <div data-reveal>
+          <i data-lucide="bone"></i>
+          <span>Apoio à saúde bucal</span>
+        </div>
+        <div data-reveal>
+          <i data-lucide="heart-pulse"></i>
+          <span>Alta digestibilidade</span>
+        </div>
+        <div data-reveal>
+          <i data-lucide="leaf"></i>
+          <span>Processo de secagem lenta</span>
+        </div>
+      </section>
+
+      <section class="section intro scroll-section" id="beneficios" data-section-name="Beneficios">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Cuidado que aparece no detalhe</p>
+          <h2>Uma loja para tutores que leem rótulo, observam textura e escolhem com critério.</h2>
+        </div>
+        <div class="benefit-grid">
+          <article data-reveal>
+            <i data-lucide="sparkles"></i>
+            <h3>Natural de verdade</h3>
+            <p>
+              Ingredientes de origem animal desidratados, com variação natural de cor, tamanho e
+              forma.
+            </p>
+          </article>
+          <article data-reveal>
+            <i data-lucide="smile-plus"></i>
+            <h3>Palatabilidade alta</h3>
+            <p>
+              Texturas e aromas preservados para tornar o petisco mais atrativo na rotina do pet.
+            </p>
+          </article>
+          <article data-reveal>
+            <i data-lucide="activity"></i>
+            <h3>Rotina equilibrada</h3>
+            <p>
+              Opcoes de baixa, media e alta dureza para diferentes portes, perfis e momentos de uso.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section catalog scroll-section" id="catalogo" data-section-name="Catalogo">
+        <div class="catalog-top">
+          <div class="section-heading" data-reveal>
+            <p class="eyebrow">Catálogo Domus Vet</p>
+            <h2>Linha Pongo</h2>
+          </div>
+          <div class="catalog-controls" aria-label="Filtros do catálogo" data-reveal>
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input type="search" placeholder="Buscar produto" aria-label="Buscar produto" data-search />
+            </div>
+            <div class="filter-row" data-filter-row>
+              <button class="chip active" type="button" data-filter="todos">Todos</button>
+              <button class="chip" type="button" data-filter="bovino">Bovino</button>
+              <button class="chip" type="button" data-filter="suino">Suíno</button>
+              <button class="chip" type="button" data-filter="caprino">Caprino</button>
+              <button class="chip" type="button" data-filter="ovino">Ovino</button>
+              <button class="chip" type="button" data-filter="frango">Frango</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-grid" data-products></div>
+      </section>
+
+      <section class="section usage scroll-section" id="uso" data-section-name="Guia de uso">
+        <div class="usage-card" data-reveal>
+          <div>
+          <p class="eyebrow">Guia de porção</p>
+            <h2>Sugestão diária por peso</h2>
+            <p>
+              Base de cálculo usada nos rótulos: até 10% da quantidade de alimento diário.
+              Supervisione sempre e consulte o veterinário de confiança.
+            </p>
+          </div>
+          <div class="calculator" aria-label="Calculadora de porção">
+            <label for="pet-weight">Peso do pet</label>
+            <div class="range-line">
+              <input id="pet-weight" type="range" min="2" max="45" value="12" data-weight />
+              <strong><span data-weight-value>12</span> kg</strong>
+            </div>
+            <div class="dose-result">
+              <span>Porção sugerida</span>
+              <strong data-dose>20g/dia</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process scroll-section" data-section-name="Seguranca">
+        <div class="process-visual" data-reveal>
+          <img src="assets/logo.png" alt="Identidade visual Domus Vet" />
+        </div>
+        <div class="process-copy" data-reveal>
+          <p class="eyebrow">Armazenamento e seguranca</p>
+          <h2>Produto seco, protegido do calor e consumido no tempo certo.</h2>
+          <div class="step-list">
+            <div>
+              <span>01</span>
+              <p>Manter em local seco e arejado, ao abrigo da luz do sol e calor.</p>
+            </div>
+            <div>
+              <span>02</span>
+              <p>Após aberto, consumir em até 15 dias para preservar qualidade e aroma.</p>
+            </div>
+            <div>
+              <span>03</span>
+              <p>Oferecer apenas a cães e gatos saudáveis, com supervisão durante o uso.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact scroll-section" id="contato" data-section-name="Contato">
+        <div class="contact-layout" data-reveal>
+          <div class="contact-content">
+            <p class="eyebrow">Pedido e atendimento</p>
+            <h2>Monte uma seleção natural para o seu pet.</h2>
+            <p>
+              Informe espécie, porte, idade e preferências de textura para receber uma indicação mais
+              adequada da linha Domus Vet.
+            </p>
+            <div class="contact-channels" aria-label="Canais de atendimento">
+              <a href="tel:+5584991412537">
+                <i data-lucide="phone"></i>
+                (84) 99141-2537
+              </a>
+              <a href="mailto:domusvet7@gmail.com">
+                <i data-lucide="mail"></i>
+                domusvet7@gmail.com
+              </a>
+              <a href="https://www.instagram.com/domusvet_1?igsh=Mm05YmF2dWg5c2Rj" target="_blank" rel="noreferrer">
+                <i data-lucide="instagram"></i>
+                @domusvet_1
+              </a>
+            </div>
+            <div class="contact-actions">
+              <a class="button primary" href="https://wa.me/5584991412537?text=Ola%20Domus%20Vet!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noreferrer">
+                <i data-lucide="message-circle"></i>
+                Chamar no WhatsApp
+              </a>
+              <a class="button dark" href="https://www.instagram.com/domusvet_1?igsh=Mm05YmF2dWg5c2Rj" target="_blank" rel="noreferrer">
+                <i data-lucide="instagram"></i>
+                Ver Instagram
+              </a>
+              <a class="button secondary" href="https://chat.whatsapp.com/Hmg39UopAgPF8ePebP3mVI?mode=gi_t" target="_blank" rel="noreferrer">
+                <i data-lucide="badge-percent"></i>
+                Grupo de promoções
+              </a>
+            </div>
+          </div>
+
+          <form
+            class="contact-form"
+            action="https://formsubmit.co/domusvet7@gmail.com"
+            method="POST"
+            data-email-form
+          >
+            <input type="hidden" name="_subject" value="Novo contato pelo site Domus Vet" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <div class="form-head">
+              <i data-lucide="send"></i>
+              <div>
+                <strong>Enviar e-mail</strong>
+                <span>Resposta direto pela Domus Vet</span>
+              </div>
+            </div>
+            <label>
+              Nome
+              <input type="text" name="Nome" placeholder="Seu nome" required />
+            </label>
+            <label>
+              E-mail
+              <input type="email" name="email" placeholder="seuemail@exemplo.com" required />
+            </label>
+            <label>
+              Telefone
+              <input type="tel" name="Telefone" placeholder="(84) 90000-0000" />
+            </label>
+            <label>
+              Assunto
+              <select name="Assunto" required>
+                <option value="">Selecione</option>
+                <option>Pedido de produtos</option>
+                <option>Dúvida sobre porção</option>
+                <option>Parceria ou revenda</option>
+                <option>Outro assunto</option>
+              </select>
+            </label>
+            <label class="full">
+              Mensagem
+              <textarea name="Mensagem" rows="4" placeholder="Conte o que seu pet precisa..." required></textarea>
+            </label>
+            <button class="button primary full" type="submit">
+              <i data-lucide="send"></i>
+              Enviar mensagem
+            </button>
+            <p class="form-note" data-form-note>
+              O primeiro envio pode solicitar confirmação do e-mail da Domus Vet pelo FormSubmit.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <span>Domus Vet</span>
+        <p>Nutrição e bem-estar animal.</p>
+      </div>
+      <span class="developer-credit">
+        Desenvolvido por <strong>Express Technology</strong>
+      </span>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
